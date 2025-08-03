@@ -10,7 +10,7 @@
 	</parent>
 	<groupId>com.education</groupId>
 	<artifactId>kubelab-be</artifactId>
-	<version>0.0.1-SNAPSHOT</version>
+	<version>0.0.1</version>
 	<name>kubelab-be</name>
 	<description>k8s experiments</description>
 	<url/>
@@ -71,6 +71,7 @@
 	</dependencies>
 
 	<build>
+		<finalName>kubelab-be</finalName>
 		<plugins>
 			<plugin>
 				<groupId>org.apache.maven.plugins</groupId>
